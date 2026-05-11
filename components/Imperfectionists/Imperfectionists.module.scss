@@ -1,0 +1,146 @@
+.section {
+  width: 100%;
+  position: relative;
+  background: var(--color-bg-dark);
+  padding: 8rem 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  width: 100%;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 6rem;
+}
+
+.eyebrow {
+  color: rgb(230, 168, 53);
+  font-size: clamp(0.75rem, 1.5vw, 1rem);
+  font-weight: 100;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 1rem;
+}
+
+.title {
+  color: var(--color-text-inverse);
+  font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-weight: 100;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 8rem;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 4rem;
+}
+
+.leftCol {
+  display: flex;
+  justify-content: center;
+}
+
+.rightCol {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 2rem;
+}
+
+/* Polaroid Frames */
+.frame {
+  width: min(100%, 450px);
+  aspect-ratio: 0.85;
+  background: white;
+  padding: 4% 4% 15% 4%;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Alternate slight rotations */
+.row:nth-child(1) .frame { transform: rotate(-2deg); }
+.row:nth-child(2) .frame { transform: rotate(1deg); }
+.row:nth-child(3) .frame { transform: rotate(-1.5deg); }
+
+.frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: #111;
+}
+
+/* Text Block */
+.textBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.inFocus {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.colorBlue { color: var(--color-azure, #00a0e9); }
+.colorRed { color: var(--color-chili, #e60000); }
+.colorYellow { color: var(--color-tangerine, #ffc800); }
+
+.signature {
+  color: var(--color-text-inverse);
+  font-size: clamp(2.5rem, 4vw, 4rem);
+  line-height: 1;
+  margin-bottom: 1.5rem;
+}
+
+.blurb {
+  color: var(--color-text-inverse);
+  font-size: 1.1rem;
+  line-height: 1.5;
+  margin-bottom: 2rem;
+  font-weight: 500;
+}
+
+.link {
+  color: var(--color-text-inverse);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.link:hover {
+  opacity: 0.7;
+}
+
+@media (max-width: 768px) {
+  .row {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+  
+  .list {
+    gap: 6rem;
+  }
+  
+  .rightCol {
+    padding: 0;
+  }
+}
